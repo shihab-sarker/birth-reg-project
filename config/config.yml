@@ -1,0 +1,28 @@
+# config.yml - the settings of the analysis. All folders are relative to the project folder.
+# analysis/00_setup.R reads this file.
+
+folders:
+  raw_bangladesh: data/bd            # raw files of Bangladesh MICS 2025 (only read)
+  raw_nepal: data/nepal              # raw files of Nepal MICS 2024-25 (only read)
+  processed: data/processed          # clean data, made by 01_data.R (records of children: never share)
+  tables: output/tables              # tables and numbers of the paper (csv)
+  figures: output/figures            # Fig. 2 of the paper
+
+analysis:
+  seed: 20250101                     # start of the random numbers
+  repetitions: 1000                  # decomposition: repetitions with a random order of the variables
+  bootstrap: 1000                    # bootstrap replicates for the confidence intervals
+  bootstrap_orders: 10               # random orders of the variables in each bootstrap replicate
+  cores: 4                           # processor cores used by 04_decomposition.R
+
+figure:
+  formats: [pdf, png]                # one file for each format; tiff is also possible
+  dpi: 600                           # resolution of png and tiff
+  width_mm: 159                      # text width of the A4 manuscript
+  height_mm: 64
+  font: Times New Roman
+  title_pt: 8                        # axis title
+  text_pt: 7                         # axis text
+  axis_line_pt: 0.3
+  interval_line_pt: 0.4              # confidence intervals
+  bar_colour: "#A6A6A6"              # grey
