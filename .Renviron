@@ -1,5 +1,0 @@
-# Project settings for R sessions started in this folder.
-# The renv sandbox is switched off: activating it adds about 20 seconds to every
-# R session and made parallel workers time out. The project library is still
-# used first.
-RENV_CONFIG_SANDBOX_ENABLED = FALSE

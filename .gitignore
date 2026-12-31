@@ -8,6 +8,8 @@ renv/
 
 # R session files
 .here
+.Rprofile
+.Renviron
 .Rhistory
 .RData
 .Rproj.user/
